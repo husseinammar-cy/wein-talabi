@@ -7,3 +7,6 @@ next-env.d.ts
 demo-logins.local.md
 test-results
 playwright-report
+
+.vercel
+.env*
