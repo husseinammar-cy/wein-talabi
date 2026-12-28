@@ -1,0 +1,19 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --bg:#f6f8f7; --card:#fff; --fg:#14201c; --muted:#5b6b66; --line:#e2e8e5; }
+.dark { --bg:#0e1513; --card:#16201d; --fg:#e8f0ed; --muted:#9bb0a9; --line:#26332f; }
+html { font-family: "IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif; }
+body { background:var(--bg); color:var(--fg); -webkit-tap-highlight-color: transparent; }
+@layer components {
+  .card { @apply rounded-2xl border p-4 shadow-sm; background:var(--card); border-color:var(--line); }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-4 py-2 text-base font-semibold transition active:scale-[.98] disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-white hover:bg-accent-dark; }
+  .btn-ghost { @apply btn border; border-color:var(--line); background:var(--card); }
+  .btn-bad { @apply btn bg-bad text-white; }
+  .input { @apply min-h-[44px] w-full rounded-xl border px-3 py-2 text-base; background:var(--card); border-color:var(--line); color:var(--fg); }
+  .muted { color:var(--muted); }
+  .skeleton { @apply animate-pulse rounded-xl; background:var(--line); }
+}
+.leaflet-container { font-family: inherit; direction:ltr; }
+.mk { display:grid; place-items:center; width:34px; height:34px; border-radius:50%; color:#fff; font-size:18px; border:3px solid #fff; box-shadow:0 2px 8px rgba(0,0,0,.35); }
+.mk-courier { background:#d97706; } .mk-home { background:#0e7c66; } .mk-order { background:#475569; width:26px; height:26px; font-size:13px; } .mk-active { background:#d97706; width:28px; height:28px; font-size:14px; }
+@media (prefers-reduced-motion: reduce){ *{ animation:none !important; transition:none !important; } }
