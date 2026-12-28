@@ -1,3 +1,13 @@
+<!-- banner -->
+<p align="center"><img src="docs/banner.svg" alt="Wein Talabi" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+</p>
+<!-- /banner -->
+
 # 📍 وين طلبي؟ (Wein Talabi)
 
 منصة تتبّع توصيل للعراق: صفحة تتبّع حيّة للزبون (بدون تطبيق/حساب)، لوحة متجر، تطبيق مندوب PWA، إدارة شركة توصيل، ومحاكي لبغداد.
